@@ -72,7 +72,7 @@ nav ul li a.activo {
 .hero {
   height: 376px;
   background: linear-gradient(rgba(35, 40, 45, 0.3), rgba(35, 40, 45, 0.3)),
-              url("assets/cabecera.jpg") center 40% / cover no-repeat;
+              url("../assets/images/cabecera.jpg") center 40% / cover no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: center;
